@@ -12,13 +12,19 @@ A small UART (serial transmitter and receiver) written in Verilog, with a baud-r
 
 Frame format: 1 start bit, 8 data bits (LSB first), 1 stop bit, no parity.
 
+## Loopback waveform
+
+![GTKWave capture of the TX-RX loopback simulation](sim/waveform.jpg)
+
+GTKWave capture of the TX-RX loopback simulation, with `clk`, `data_in`, `rx_data_out`, `tx_start`, `tx_busy` and `tx_wire` visible.
+
 ## Repository layout
 
 ```
 .
 ├── rtl/    design sources (baud_gen.v, uart_tx.v, uart_rx.v)
 ├── tb/     testbenches (uart_tx_tb.v, uart_rx_tb.v)
-├── sim/    VCD waveform dumps from the testbenches
+├── sim/    VCD waveform dumps from the testbenches, plus the GTKWave screenshot
 ├── .gitignore
 └── README.md
 ```
